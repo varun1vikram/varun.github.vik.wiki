@@ -1,0 +1,11 @@
+
+This dataset was used in R.A. Fisher's classic 1936 paper, [The Use of Multiple Measurements in Taxonomic Problems](http://rcs.chemometrics.ru/Tutorials/classification/Fisher.pdf). This dataset can also be found on [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/index.php).
+
+The dataset includes three iris species (setosa, versicolor, virginica) with 50 samples each. 
+The columns in this dataset are:
+* ID
+* SepalLength(cm)
+* SepalWidth(cm)
+* PetalLength(cm)
+* PetalWidth(cm)
+* Species
