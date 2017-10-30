@@ -12,8 +12,7 @@ The columns in this dataset are:
 * Species
 
 # Purpose
-The purpose is to predict the species of iris based on the flower measurements in centimeters. We will be using different Machine Learning Models such as Logistic Regression, Decision Tree, K-Nearest Neighbors, Naive Bayes, Support Vector Machine. Based on these models we will select the best model for our predictions with maximum accuracy and minimum error.
-
+The purpose is to predict the species of iris based on the flower measurements in centimeters. We will be using K-Nearest Neighbor as our model to predict the species.
 
 # Software Used
 * Python (Numpy, Pandas, Matplotlib, Seaborn)
